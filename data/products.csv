@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_cost,unit_price
+P001,Laptop Pro 14,Technology,3200.00,4590.00
+P002,Wireless Mouse,Accessories,45.00,89.90
+P003,Office Chair,Furniture,380.00,699.00
+P004,Standing Desk,Furniture,850.00,1390.00
+P005,Monitor 27,Technology,780.00,1299.00
+P006,USB-C Hub,Accessories,95.00,179.00
+P007,Noise Cancelling Headset,Technology,420.00,799.00
+P008,Notebook Pack,Office Supplies,18.00,39.90

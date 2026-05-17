@@ -1,0 +1,13 @@
+order_id,order_date,customer_id,channel,payment_method,status
+O1001,2025-01-08,C001,Online,Credit Card,Completed
+O1002,2025-01-16,C002,Retail,Debit Card,Completed
+O1003,2025-02-04,C003,Sales Rep,Invoice,Completed
+O1004,2025-02-19,C004,Online,Pix,Completed
+O1005,2025-03-07,C005,Retail,Credit Card,Completed
+O1006,2025-03-21,C006,Sales Rep,Invoice,Completed
+O1007,2025-04-03,C007,Online,Pix,Completed
+O1008,2025-04-25,C008,Sales Rep,Invoice,Completed
+O1009,2025-05-11,C009,Retail,Credit Card,Completed
+O1010,2025-05-28,C010,Online,Credit Card,Completed
+O1011,2025-06-09,C001,Sales Rep,Invoice,Completed
+O1012,2025-06-22,C003,Online,Pix,Completed

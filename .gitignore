@@ -1,0 +1,15 @@
+# Power BI local/cache files
+*.pbit.cache
+*.tmp
+*.temp
+
+# Local database exports
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,city,state,region
+C001,Aurora Retail,Corporate,Sao Paulo,SP,Southeast
+C002,Blue Market,Small Business,Rio de Janeiro,RJ,Southeast
+C003,Cerrado Supplies,Corporate,Brasilia,DF,Central-West
+C004,Delta Stores,Consumer,Salvador,BA,Northeast
+C005,Estrela Commerce,Small Business,Porto Alegre,RS,South
+C006,Futura Digital,Corporate,Curitiba,PR,South
+C007,Global Shop,Consumer,Belo Horizonte,MG,Southeast
+C008,Horizon Partners,Corporate,Recife,PE,Northeast
+C009,Inova Trade,Small Business,Goiania,GO,Central-West
+C010,Jade Distribution,Consumer,Fortaleza,CE,Northeast
